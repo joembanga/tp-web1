@@ -76,15 +76,13 @@ h3 {
     outline-offset: 2px;
 }
 
-/* 4. Hero : image de fond assombrie par un voile uni */
+/* 4. Hero avec une image de fond */
 .hero {
     position: relative;
     display: flex;
     align-items: center;
     min-height: 75vh;
-    background: #1b191b
-        url("images/hero_compressed.webp")
-        center / cover no-repeat;
+    background: #1b191b url("images/hero_compressed.webp") center / cover no-repeat;
     color: #fff;
 }
 
